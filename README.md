@@ -34,3 +34,6 @@ step5. Add and commit
     ->  then 2nd step is to commit
         git commit -m
         m stands for message
+
+    ->  Status check
+        git status (to check status)
