@@ -20,7 +20,7 @@ step3. Congifure Git Bash
 
 step4. After configuration
     -> Copy Remote repo to Local folder
-       Using git clone <repository url>
+       Using <b>git clone <repository url></b>
     -> Once you copy repo
        run some commands like cd(change directory) pwd(location) ls(to see files in repo)
        ls -a(to see hidden files)
