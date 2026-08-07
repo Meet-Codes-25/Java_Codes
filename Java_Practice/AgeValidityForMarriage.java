@@ -51,3 +51,5 @@ class AgeValidityForMarriage
         System.out.println(output); //method 2 to print
     }
 }
+
+// A static method can be called using the class name without creating an object.
